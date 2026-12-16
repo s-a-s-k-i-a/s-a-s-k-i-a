@@ -14,7 +14,8 @@
 For business-critical commerce, digital platforms and production AI.<br/>
 **From decision to code.**
 
-**WooCommerce Core Contributor · WordOps Contributor · Hermes Agent Contributor**
+**WordPress Core Contributor · WooCommerce Core Contributor**<br/>
+WordOps Contributor · Hermes Agent Contributor
 
 <p>
   <a href="https://isla-stud.io/#gespraech"><strong>Discuss a project</strong></a>&nbsp; · &nbsp;
@@ -75,15 +76,15 @@ When the decision needs to become a sound architecture, a practical roadmap or w
 
 ## Evidence from real systems
 
-### Merged upstream work
+### Accepted upstream contributions
 
+- **WordPress Core** · [Changeset 65226](https://github.com/WordPress/wordpress-develop/commit/99b01444011827d757aa6fe36d81922411d5e18a) credits me as [jyria](https://profiles.wordpress.org/jyria/) for my work on [PR #11610](https://github.com/WordPress/wordpress-develop/pull/11610). WordPress administrators can now select individual translation updates on the Updates screen.
 - **WooCommerce Core — merged.** [PR #65607](https://github.com/woocommerce/woocommerce/pull/65607) prevents unsaved order items from being silently overwritten during remove-and-readd cycles.
 - **WordOps — merged.** [PR #724](https://github.com/WordOps/WordOps/pull/724) hardens download error handling when a network exception has no reason; [PR #777](https://github.com/WordOps/WordOps/pull/777) serves missing CSS and JavaScript files with the correct MIME type.
 - **html2canvas-pro — merged and released.** [PR #213](https://github.com/yorickshan/html2canvas-pro/pull/213) keeps text-range offsets aligned after `text-transform`; the maintainer confirmed the fix in v2.0.4.
 
 ### Active upstream work
 
-- **WordPress Core — patch in review.** [PR #11610](https://github.com/WordPress/wordpress-develop/pull/11610), attached to [Trac #42281](https://core.trac.wordpress.org/ticket/42281), makes translation updates individually selectable and deferrable. Human reviewer feedback is incorporated and focused regression coverage is included; the patch remains open.
 - **Hermes Agent — open review.** [PR #70226](https://github.com/NousResearch/hermes-agent/pull/70226) preserves the reason for a denied action across the approval boundary. The upstream review confirmed the underlying propagation bug and the fix was rebased to current `main`.
 
 ### Upstream diagnostics
